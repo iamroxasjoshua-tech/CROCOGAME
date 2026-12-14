@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CROCODILE SLAYER</title>
+<meta name="claude:search" content="A cute side-scrolling platformer in the style of classic Mario. A girl with cat ears runs and jumps through a pastel cloud world, collects peso coins, stomps corrupt buwaya senator crocodiles (Philippine political satire), beats the crocodile President boss who pushes the Pax Silica data center (with a power-up from a question block before the stairs that makes the player glow like the Philippine flag and fire a one-time transparency beam) and wins with a dancing cat. Keyboard and touch controls.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>CROCODILE SLAYER</h1>
+<div id="wrap"><canvas id="c" width="800" height="448"></canvas><img id="gif" alt="Dancing cat"></div>
+<div id="pad">
+  <div><button data-k="l">◀</button><button data-k="r">▶</button></div>
+  <div><button data-k="fire" id="fireBtn" style="display:none">BEAM</button><button data-k="run">RUN</button><button data-k="jump">JUMP</button></div>
+</div>
+<p class="hint">Arrow keys or A/D to move, Space or W to jump, Shift to run. Bump the ? block just before the stairs to get a power-up that fires one full-screen Transparency Beam (F or K to fire). Collect peso coins, stomp the buwaya senators and beat the buwaya President to reach the flag.</p>
+<script src="game.js"></script>
+</body>
+</html>
